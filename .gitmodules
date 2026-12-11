@@ -5,6 +5,3 @@
 [submodule "SEMID"]
 	path = SEMID
 	url = https://github.com/lucaweihs/semid
-[submodule "sBIC"]
-	path = sBIC
-	url = https://github.com/lucaweihs/sbic
